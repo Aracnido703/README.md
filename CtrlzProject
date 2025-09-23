@@ -1,0 +1,16 @@
+- ¿Cuál es el problema?
+Falta de conocimiento al implementar nuestras ideas.
+- ¿Qué tecnología usarán?
+Usaremos JavaScript, HTML y CSS para desarrollar la página web. JavaScript para la lógica, HTML para la estructura y CSS para los estilos.
+- ¿Cuál es la solución?
+Enfocarnos en lo que sabemos ahora y finzalizar esas ideas con nuestro poco conocimiento.
+- ¿Cuáles son los beneficios?
+Permite trasnsacciones más rápidas en base a comodidad y un fácil uso mediante QR o mediante otro uso más conveniente y efectivo.
+- ¿Cuál es su arquitectura/stack simple?
+Nuestra arqiutectura será basada en microtransacciones cliente-cliente.
+Lenguajes: Js, HTML y css.
+- ¿Qué funciones son indispensables?
+Una Base de Datos y Billetera.
+- ¿Quién será responsable de construir qué parte?
+Valeria y Rivera: Administración.
+Otero y Javier: Programación.
